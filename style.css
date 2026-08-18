@@ -11,42 +11,86 @@ body{
 
     height: 100vh;
     min-width: 390px;
+    gap: 15px;
 }
 
 header {
     background-color: lightcoral;
+    border-radius: 10px;
+    height: 20%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 nav {
     background-color: lightgreen;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-header p,
-nav p,
-aside p,
-main p,
-article p,
-figure p,
-section p,
-footer p {
-    background-color: transparent;
-    text-align: center;
+
+article {
+    background-color: lightskyblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+    height: 65%;
+    width: 85%;
+    border-radius: 10px;
 }
 
-#paragrafo p{
-    background-color: transparent;
-    text-align: center;
+figure {
+    background-color: lightgoldenrodyellow;
+    border-radius: 10px;
+    height: 30%;
+    width: 80%;
+    margin: 0; /* figure ja tem margin propria */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#paragrafo {
+    background-color: rgb(255, 255, 115);
+    border-radius: 10px;
+    height: 30%;
+    width: 80%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#paragrafo p {
+    margin: 0;
 }
 
 div {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    flex: 1;
+    border-radius: 10px;
+    gap: 15px;
+    height: 100%;
 }
 
 aside {
     background-color: lightpink;
+    border-radius: 10px;
+    width: 30%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 main {
@@ -54,26 +98,32 @@ main {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    flex: 1;
+
+    width: 70%;
+    height: 100%;
+    border-radius: 10px;
+    gap: 8px;
+    align-items: center;
 }
 
-article {
-    background-color: lightskyblue;
-    height: 90%;
-}
-
-figure {
-    background-color: lightgoldenrodyellow;
-}
-
-p {
-    background-color: lightyellow;
-}
 
 section {
     background-color: rgb(35, 104, 255);
+    border-radius: 10px;
+    width: 85%;
+    height: 15%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 footer {
     background-color: purple;
+    border-radius: 10px;
+
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
