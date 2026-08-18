@@ -1,0 +1,79 @@
+
+
+h1{
+    display: none;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    height: 100vh;
+    min-width: 390px;
+}
+
+header {
+    background-color: lightcoral;
+}
+
+nav {
+    background-color: lightgreen;
+}
+
+header p,
+nav p,
+aside p,
+main p,
+article p,
+figure p,
+section p,
+footer p {
+    background-color: transparent;
+    text-align: center;
+}
+
+#paragrafo p{
+    background-color: transparent;
+    text-align: center;
+}
+
+div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex: 1;
+}
+
+aside {
+    background-color: lightpink;
+}
+
+main {
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+article {
+    background-color: lightskyblue;
+    height: 90%;
+}
+
+figure {
+    background-color: lightgoldenrodyellow;
+}
+
+p {
+    background-color: lightyellow;
+}
+
+section {
+    background-color: rgb(35, 104, 255);
+}
+
+footer {
+    background-color: purple;
+}
